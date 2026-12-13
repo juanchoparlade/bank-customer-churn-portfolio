@@ -19,6 +19,13 @@ to identify churn drivers, using SQL joins, subqueries, window functions, and CT
 - `EstimatedSalary`: The estimated salary of the customer.
 - `Exited`: Whether the customer has churned (`1` = yes, `0` = no).
 
+### Transactions
+- `TransactionId`: A unique identifier for each transaction.
+- `CustomerId`: Links to `CustomerId` in `Bank_Churn.csv` and is the join key for customer transactions.
+- `TransactionDate`: The date when the transaction occurred.
+- `TransactionType`: The transaction category: Deposit, POS Purchase, Bill Payment, Withdrawal, or Transfer.
+- `Amount`: The monetary transaction value; negative amounts indicate funds leaving the account.
+
 ## Key Findings
 1. **Germany churns at ~32%** — roughly double France and Spain (~16%)
 2. **Product count is the strongest churn driver**: customers with 1 product churn 
