@@ -28,8 +28,8 @@ to identify churn drivers, using SQL joins, subqueries, window functions, and CT
 
 ## Key Findings
 1. **Germany churns at ~32%** — roughly double France and Spain (~16%)
-2. **Product count is the strongest churn driver**: customers with 1 product churn 
-   at ~43%, but customers with 3+ products churn at 85-100%
+2. **Product count is the strongest churn driver**: customers with 1 product churn
+   at 27.71%; 2 products at 7.58%, 3 products at 82.71%, and 4 products at 100%
 3. **Age compounds the risk**: churn peaks at 51% for the 46-60 age group, vs. 
    7.6% for customers under 30
 4. **Highest-risk segment**: 46-60 year-olds in Germany with 3 products — 100% churned
