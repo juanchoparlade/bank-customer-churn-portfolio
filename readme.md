@@ -4,6 +4,21 @@
 Analysis of a 10,000-customer bank dataset (customers + transaction history) 
 to identify churn drivers, using SQL joins, subqueries, window functions, and CTEs.
 
+## Data Dictionary
+- `CustomerId`: A unique identifier for each customer.
+- `Surname`: The customer's last name.
+- `CreditScore`: A numerical value representing the customer's credit score.
+- `Geography`: The country where the customer resides: France, Spain, or Germany.
+- `Gender`: The customer's gender: Male or Female.
+- `Age`: The customer's age.
+- `Tenure`: The number of years the customer has been with the bank.
+- `Balance`: The customer's account balance.
+- `NumOfProducts`: The number of bank products the customer uses, such as a savings account or credit card.
+- `HasCrCard`: Whether the customer has a credit card (`1` = yes, `0` = no).
+- `IsActiveMember`: Whether the customer is an active member (`1` = yes, `0` = no).
+- `EstimatedSalary`: The estimated salary of the customer.
+- `Exited`: Whether the customer has churned (`1` = yes, `0` = no).
+
 ## Key Findings
 1. **Germany churns at ~32%** — roughly double France and Spain (~16%)
 2. **Product count is the strongest churn driver**: customers with 1 product churn 
